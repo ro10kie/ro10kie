@@ -1,4 +1,7 @@
-Building and measuring ML systems: LLM serving infrastructure and recommender systems.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+  <img alt="hi, i'm ro10kie / building and measuring ML systems / LLM serving infra · recommender systems / every number traces to a script" src="assets/intro-light.svg">
+</picture>
 
 ## 🛠️ Projects
 
