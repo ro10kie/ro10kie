@@ -9,7 +9,7 @@
 
 ## 🤖 How I Build
 
-I use Claude Code daily for scaffolding, review and research. Core modules are hand-written; each repo's README says which parts and how they were verified.
+I use Claude Code daily for vibe-coding, scaffolding, review and research.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/claude-code-tokens-dark.svg">
