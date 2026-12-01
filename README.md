@@ -5,7 +5,7 @@
 
 ## 🛠️ Projects
 
-- **[aibrix-routing-fidelity](https://github.com/ro10kie/aibrix-routing-fidelity)**: does AIBrix's gateway keep an accurate view of each vLLM engine's prefix cache under restarts, event replays and evictions, and what does routing cost as the fleet grows? *In progress.*
+- **[leetcode-learning-system](https://github.com/ro10kie/leetcode-learning-system)**: an AI-assisted LeetCode coach built only from Claude Code skills and plain files. It trains you to recognize patterns in problems you have never seen: you name the pattern before writing any code, hints come in levels you ask for, and review is scheduled per pattern by spaced repetition.
 
 ## 🤖 How I Build
 
