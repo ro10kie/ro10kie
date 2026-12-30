@@ -18,7 +18,9 @@
 **[vllm-project/aibrix](https://github.com/vllm-project/aibrix)**, a Kubernetes control plane for LLM inference
 
 - [#3774](https://github.com/vllm-project/aibrix/pull/3774) (merged): purge a pod's prefix-cache index when its engine container restarts in place, so requests are no longer routed on stale entries. Fixes [#3728](https://github.com/vllm-project/aibrix/issues/3728).
-- [#3828](https://github.com/vllm-project/aibrix/pull/3828) (merged): parse histogram bucket bounds twice per export instead of four times, which makes each pod metric scrape about 5% faster. First change of an accepted RFC, [#3818](https://github.com/vllm-project/aibrix/issues/3818).
+- [#3818](https://github.com/vllm-project/aibrix/issues/3818) (RFC, completed): remove repeated work from the gateway's pod metric scrapes, which run every 50 ms for each pod in the shipped configurations. All four changes are merged, and so is a final test cleanup, [#4082](https://github.com/vllm-project/aibrix/pull/4082).
+  - [#3993](https://github.com/vllm-project/aibrix/pull/3993): skip parsing metric families that have not changed since the pod's last scrape. In a benchmark with 100 pods replaying metrics captured from a loaded vLLM engine, a scrape takes 52% less CPU, and the refresh loop keeps up with its 50 ms interval: 99.9% of the scrapes, up from 59%.
+  - [#3828](https://github.com/vllm-project/aibrix/pull/3828), [#3893](https://github.com/vllm-project/aibrix/pull/3893) and [#3973](https://github.com/vllm-project/aibrix/pull/3973): parse histogram bucket bounds twice per export instead of four times, merge one-engine series without copying them, and build metric labels without a map. They take about 5%, 2% and 5.5% off the time of a scrape.
 
 ## 🤖 How I Build
 
